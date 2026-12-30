@@ -27,7 +27,7 @@ transformed += sin(windTime * vec3(5.1, 6.3, 4.7) + position.yzx * vec3(3.1, 2.7
 #endif
 `;
 
-/** Moves a tree in the wind. The higher and the further out, the more. */
+/** Moves a tree or a hedge in the wind. The higher and the further out, the more. */
 export default class TreeWind extends Script {
   static fields = {
     strength: { min: 0, max: 5 },
